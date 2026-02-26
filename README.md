@@ -1,16 +1,74 @@
-# React + Vite
+# EDUCITY – E-Learning Platform
+A modern and responsive educational website built using React and Vite, designed to showcase academic programs, campus facilities, testimonials, and contact information.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+EDUCITY is a frontend-based e-learning platform developed using a component-based architecture in React. The project demonstrates modern UI design, responsive layout techniques, and optimized development workflow using Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project can serve as:
 
-## React Compiler
+- A frontend portfolio project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- A base template for a full Learning Management System (LMS)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Responsive design for all screen sizes
+
+- Modular component-based structure
+
+- Smooth navigation bar
+
+- Programs showcase section
+
+- Campus information section
+
+- Video integration
+
+- Testimonials section
+
+- Contact section
+
+- Fast development environment using Vite
+
+## 🛠 Tech Stack
+
+- React.js
+
+- Vite
+
+- JavaScript 
+
+- HTML5
+
+- CSS3
+
+## 💻 System Requirements
+
+Make sure you have the following installed:
+
+- Node.js (v16 or above recommended)
+
+- npm (comes with Node.js)
+
+- Modern Web Browser (Chrome, Edge, Firefox)
+
+## ⚙ Installation Guide
+### 1️⃣ Clone the Repository
+- git clone https://github.com/your-username/educity-e-learning-platform.git
+
+- cd educity-e-learning-platform
+
+### 2️⃣ Install Dependencies
+- npm install
+
+### 3️⃣ Run Development Server
+- npm run dev
+
+Open your browser and visit:
+- http://localhost:5173
+
+### 4️⃣ Build for Production
+- npm run build
+
+
