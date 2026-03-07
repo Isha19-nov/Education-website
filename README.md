@@ -1,74 +1,60 @@
-# EDUCITY – E-Learning Platform
-A modern and responsive educational website built using React and Vite, designed to showcase academic programs, campus facilities, testimonials, and contact information.
+# 🖼 AI Image Generator Website
+
+A responsive web application that allows users to generate AI-based images using text prompts.
 
 ## 📌 Overview
 
-EDUCITY is a frontend-based e-learning platform developed using a component-based architecture in React. The project demonstrates modern UI design, responsive layout techniques, and optimized development workflow using Vite.
+The AI Image Generator is a web-based application built using HTML, CSS, and JavaScript.
+It allows users to input text prompts and generate images dynamically through API integration.
 
-This project can serve as:
+This project demonstrates:
 
-- A frontend portfolio project
+- API handling
 
-- A base template for a full Learning Management System (LMS)
+- DOM manipulation
+
+- Asynchronous JavaScript (fetch/async-await)
+
+- Responsive UI design
 
 ## ✨ Features
 
-- Responsive design for all screen sizes
+- Text prompt-based image generation
 
-- Modular component-based structure
+- API integration
 
-- Smooth navigation bar
+-  Loading animation
 
-- Programs showcase section
+- Responsive design
 
-- Campus information section
+- Download generated images
 
-- Video integration
-
-- Testimonials section
-
-- Contact section
-
-- Fast development environment using Vite
+- Clean and modern UI
 
 ## 🛠 Tech Stack
-
-- React.js
-
-- Vite
-
-- JavaScript 
 
 - HTML5
 
 - CSS3
 
+- JavaScript 
+
+- External Image Generation API
+
 ## 💻 System Requirements
-
-Make sure you have the following installed:
-
-- Node.js (v16 or above recommended)
-
-- npm (comes with Node.js)
 
 - Modern Web Browser (Chrome, Edge, Firefox)
 
+- Internet Connection (for API requests)
+
 ## ⚙ Installation Guide
-### 1️⃣ Clone the Repository
-- git clone https://github.com/your-username/educity-e-learning-platform.git
+## 1️⃣ Clone the Repository
 
-- cd educity-e-learning-platform
+- git clone https://github.com/your-username/ai-image-generator-website.git
+- cd ai-image-generator-website
 
-### 2️⃣ Install Dependencies
-- npm install
+## 2️⃣ Open in Browser
 
-### 3️⃣ Run Development Server
-- npm run dev
+Simply open:
 
-Open your browser and visit:
-- http://localhost:5173
-
-### 4️⃣ Build for Production
-- npm run build
-
-
+- index.html
